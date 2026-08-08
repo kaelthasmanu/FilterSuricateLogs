@@ -106,3 +106,5 @@ docs/_site/
 # MSBuild generated files
 *.GeneratedMSBuildEditorConfig.editorconfig
 *.AssemblyAttributes.cs
+
+matches.csv
